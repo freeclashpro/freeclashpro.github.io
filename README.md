@@ -1,4 +1,4 @@
-# 免费ClashPro节点 - 12月15日19.4M/S|免费Clash节点/Shadowrocket节点/SSR节点/V2ray节点/Singbox节点免费节点订阅分享  更新时间 2026-12-15 10:19:19
+# 免费ClashPro节点 - 12月22日21.3M/S|免费Shadowrocket节点/Clash节点/V2ray节点/Singbox节点/SSR节点免费节点订阅分享  更新时间 2026-12-22 11:35:21
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freeclashpro.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freeclashpro.github.io/uploads/2026/12/0-20261215.yaml
-- https://freeclashpro.github.io/uploads/2026/12/1-20261215.yaml
-- https://freeclashpro.github.io/uploads/2026/12/2-20261215.yaml
-- https://freeclashpro.github.io/uploads/2026/12/3-20261215.yaml
-- https://freeclashpro.github.io/uploads/2026/12/4-20261215.yaml
+- https://freeclashpro.github.io/uploads/2026/12/0-20261222.yaml
+- https://freeclashpro.github.io/uploads/2026/12/1-20261222.yaml
+- https://freeclashpro.github.io/uploads/2026/12/2-20261222.yaml
+- https://freeclashpro.github.io/uploads/2026/12/3-20261222.yaml
+- https://freeclashpro.github.io/uploads/2026/12/4-20261222.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freeclashpro.github.io/uploads/2026/12/0-20261215.txt
-- https://freeclashpro.github.io/uploads/2026/12/1-20261215.txt
-- https://freeclashpro.github.io/uploads/2026/12/2-20261215.txt
-- https://freeclashpro.github.io/uploads/2026/12/3-20261215.txt
-- https://freeclashpro.github.io/uploads/2026/12/4-20261215.txt
+- https://freeclashpro.github.io/uploads/2026/12/0-20261222.txt
+- https://freeclashpro.github.io/uploads/2026/12/1-20261222.txt
+- https://freeclashpro.github.io/uploads/2026/12/2-20261222.txt
+- https://freeclashpro.github.io/uploads/2026/12/3-20261222.txt
+- https://freeclashpro.github.io/uploads/2026/12/4-20261222.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freeclashpro.github.io/uploads/2026/12/20261215.json
+- https://freeclashpro.github.io/uploads/2026/12/20261222.json
 
 ## 更多Clash节点订阅 ：
 
